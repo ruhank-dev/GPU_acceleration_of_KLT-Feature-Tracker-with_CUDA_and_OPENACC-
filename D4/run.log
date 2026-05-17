@@ -1,0 +1,293 @@
+(KLT) Selecting the 150 best features from a 320 by 240 image...  Image loaded: 320 x 240 (using PINNED memory for GPU)
+
+╔═══════════════════════════════════════════════════════════╗
+║         GPU MEMORY POOL INITIALIZATION (V3.1)             ║
+║                   WITH CUDA STREAMS                       ║
+╚═══════════════════════════════════════════════════════════╝
+
+📊 Configuration:
+   Image: 320x240 (0 MB)
+   Pyramid levels: 2
+   Max features: 3264
+
+📷 Allocating pyramid buffers:
+   Level 0: 320x240 (300 KB)
+   Level 1: 160x120 (75 KB)
+
+📦 Allocating working buffers:
+   Work buffers: 3x 300 KB + kernel
+
+🎯 Allocating feature buffers:
+   Features: 3264 points (76 KB)
+
+🌊 Creating CUDA streams for async operations:
+   ✓ Convolution stream: 0x5a1a99ddb170
+   ✓ Feature ops stream: 0x5a1a99e13400
+   ✓ Pyramid stream:     0x5a1a99e12c00
+   ✓ Default stream:     NULL (synchronous)
+
+✅ GPU Memory Pool initialized in 0.000 seconds
+   Total allocated: 2.05 MB
+   Streams created: 3 async + 1 default
+═══════════════════════════════════════════════════════════
+
+GPU Memory Pool initialized successfully!
+
+╔══════════════════════════════════════════════════════════╗
+║           TESTING STREAM OVERLAP                         ║
+╚══════════════════════════════════════════════════════════╝
+
+Creating test images (320x240)...
+✓ Test images allocated successfully
+Filling test data...
+✓ Test data filled
+Creating CUDA events...
+✓ CUDA events created
+
+Test 1: WITH sync after each operation (OLD WAY)
+-----------------------------------------------
+  Operation 1: 0.37 ms
+  Operation 2: 0.29 ms
+  Total time:  0.65 ms
+
+Test 2: WITHOUT sync (NEW WAY - OVERLAPPED)
+--------------------------------------------
+  Total time:  0.00 ms
+
+╔══════════════════════════════════════════════════════════╗
+║                    RESULTS                               ║
+╠══════════════════════════════════════════════════════════╣
+║  Speedup:        infx faster                          ║
+║  Overlap:        100.0% overlap achieved                ║
+║                                                          ║
+║  Status:         ✅ EXCELLENT! Streams working!         ║
+╚══════════════════════════════════════════════════════════╝
+
+Cleaning up test images...
+✓ Cleanup complete
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║              STARTING KLT FEATURE TRACKING                       ║
+╚══════════════════════════════════════════════════════════════════╝
+Configuration:
+  - Features: 150
+  - Frames: 10
+  - Image size: 320x240
+  - Window size: 7x7
+  - Pyramid levels: 2
+  - Mode: GPU ACCELERATED ⚡
+
+Frame 0: Selecting good features...
+[WRAPPER] selectGoodFeatures using GPU (image=320x240, window=7x7)
+
+	150 features found.
+(KLT) Writing 150 features to PPM file: 'feat0.ppm'
+(KLT) Tracking 150 features in a 320 by 240 image...  
+	145 features successfully tracked.
+(KLT) Writing 145 features to PPM file: 'feat1.ppm'
+(KLT) Tracking 145 features in a 320 by 240 image...  
+	141 features successfully tracked.
+(KLT) Writing 141 features to PPM file: 'feat2.ppm'
+(KLT) Tracking 141 features in a 320 by 240 image...  
+	140 features successfully tracked.
+(KLT) Writing 140 features to PPM file: 'feat3.ppm'
+(KLT) Tracking 140 features in a 320 by 240 image...  
+	138 features successfully tracked.
+(KLT) Writing 138 features to PPM file: 'feat4.ppm'
+(KLT) Tracking 138 features in a 320 by 240 image...  
+	134 features successfully tracked.
+(KLT) Writing 134 features to PPM file: 'feat5.ppm'
+(KLT) Tracking 134 features in a 320 by 240 image...  
+	130 features successfully tracked.
+(KLT) Writing 130 features to PPM file: 'feat6.ppm'
+(KLT) Tracking 130 features in a 320 by 240 image...  
+	126 features successfully tracked.
+(KLT) Writing 126 features to PPM file: 'feat7.ppm'
+(KLT) Tracking 126 features in a 320 by 240 image...  
+	126 features successfully tracked.
+(KLT) Writing 126 features to PPM file: 'feat8.ppm'
+(KLT) Tracking 126 features in a 320 by 240 image...  
+	124 features successfully tracked.
+(KLT) Writing 124 features to PPM file: 'feat9.ppm'
+(KLT) Writing feature table to text file: 'features.txt'
+(KLT) Writing feature table to binary file: 'features.ft'
+[GPU] Computing all 3264 candidates
+  ✓ Found 150 features
+
+Frame 1: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.17 ms (all levels overlapped!)
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.18 ms (all levels overlapped!)
+  ✓ Tracked 145 features
+
+Frame 2: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.09 ms (all levels overlapped!)
+  ✓ Tracked 141 features
+
+Frame 3: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.08 ms (all levels overlapped!)
+  ✓ Tracked 140 features
+
+Frame 4: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.09 ms (all levels overlapped!)
+  ✓ Tracked 138 features
+
+Frame 5: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.09 ms (all levels overlapped!)
+  ✓ Tracked 134 features
+
+Frame 6: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.08 ms (all levels overlapped!)
+  ✓ Tracked 130 features
+
+Frame 7: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.08 ms (all levels overlapped!)
+  ✓ Tracked 126 features
+
+Frame 8: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.09 ms (all levels overlapped!)
+  ✓ Tracked 126 features
+
+Frame 9: Tracking features...
+[PYRAMID] Using GPU with pool buffers
+
+🔺 GPU Pyramid Build (subsampling=4, levels=2)
+  Level 1: 320x240 -> 80x60
+  ✅ Pyramid built in 0.08 ms (all levels overlapped!)
+  ✓ Tracked 124 features
+
+╔══════════════════════════════════════════════════════════════════╗
+║                    TRACKING COMPLETED                            ║
+╚══════════════════════════════════════════════════════════════════╝
+⏱️  Total execution time: 0.0829 seconds
+📊 Average time per frame: 0.0083 seconds
+🎯 Processing rate: 120.62 fps
+
+💾 Saving results...
+  ✓ Written to features.txt and features.ft
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║                    GPU PERFORMANCE ANALYSIS                            ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════════════╗
+║           UNIFIED GPU PERFORMANCE ANALYSIS                      ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────┐
+│ OPERATION SUMMARY                                               │
+├─────────────────────────────┬───────┬────────────┬─────────────┤
+│ Operation Type              │ Calls │ Total Time │ Avg Time    │
+├─────────────────────────────┼───────┼────────────┼─────────────┤
+│ Convolution (V+H)           │     2 │    0.0006s │     0.31ms │
+│   - Vertical                │     1 │            │             │
+│   - Horizontal              │     1 │            │             │
+├─────────────────────────────┼───────┼────────────┼─────────────┤
+│ Interpolate                 │     0 │    NEVER CALLED        │
+│ Store Features              │     0 │    NEVER CALLED        │
+│ Extract Features            │     0 │    NEVER CALLED        │
+│ Select Good Features        │     0 │    NEVER CALLED        │
+├─────────────────────────────┼───────┼────────────┼─────────────┤
+│ TOTAL                       │     2 │    0.0006s │     0.31ms │
+└─────────────────────────────┴───────┴────────────┴─────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│ TIME BREAKDOWN                                                  │
+├────────────────────────────────────────────────────────────────┤
+│ Host→Device Transfer:      0.0001s  ( 20.1%)                   │
+│ GPU Kernel Execution:      0.0001s  ( 16.8%)                   │
+│ Device→Host Transfer:      0.0004s  ( 63.1%)                   │
+├────────────────────────────────────────────────────────────────┤
+│ TOTAL GPU TIME:            0.0006s  (100.0%)                   │
+└────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│ PERFORMANCE INSIGHTS                                            │
+├────────────────────────────────────────────────────────────────┤
+│ Memory Transfer: 83.2% | Computation: 16.8%
+│ ⚠️  WARNING: Memory transfers dominate (>70%)                  │
+│    → Consider keeping data on GPU between operations          │
+│                                                                 │
+│ ⚠️  ISSUE: Interpolate & Store never called!                   │
+│    → These should run during feature tracking                 │
+│    → Check if feature_ops_wrapper.c is linking correctly      │
+│ ℹ️  Extract & Select called only once                          │
+│    → This is normal for single-frame processing               │
+│    → For tracking, these should be called per frame           │
+└────────────────────────────────────────────────────────────────┘
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                    PERFORMANCE SUMMARY                                 ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+📈 Overall Statistics:
+   Total Runtime:        0.0829 seconds
+   Frames Processed:     10
+   Features Tracked:     150
+   Image Resolution:     320x240 pixels
+   Pyramid Levels:       2
+
+🎯 Performance Metrics:
+   Time per Frame:       0.0083 seconds
+   Time per Feature:     0.0553 ms
+   Processing Rate:      120.62 fps
+   Throughput:           9.26 Mpixels/sec
+
+💡 Optimization Tips:
+   1. Memory transfers account for significant overhead
+   2. Consider batching operations to reduce sync points
+   3. Increase batch size (more frames) for better GPU utilization
+   4. Use pinned memory for faster H2D/D2H transfers
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                    END OF PERFORMANCE REPORT                           ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+🧹 Cleaning up...
+
+🧹 Freeing GPU memory pool...
+   Destroying CUDA streams...
+✅ GPU memory pool freed (including streams)
+
+✅ Done!
+

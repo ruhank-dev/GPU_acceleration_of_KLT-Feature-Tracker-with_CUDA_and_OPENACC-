@@ -1,0 +1,632 @@
+===============================
+Run #1 at: 2025-10-28 19:50:21
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5680 KB (Memory)
+GPU_TIME: 1.63 seconds (Wall) | 0.05 seconds (CPU) | 106924 KB (Memory)
+
+===============================
+Run #2 at: 2025-10-28 19:50:22
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5748 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107152 KB (Memory)
+
+===============================
+Run #3 at: 2025-10-28 19:50:23
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107220 KB (Memory)
+
+===============================
+Run #4 at: 2025-10-28 19:50:23
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5788 KB (Memory)
+GPU_TIME: 0.14 seconds (Wall) | 0.06 seconds (CPU) | 107308 KB (Memory)
+
+===============================
+Run #5 at: 2025-10-28 19:50:24
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5620 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107168 KB (Memory)
+
+===============================
+Run #6 at: 2025-10-28 19:50:25
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5780 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.05 seconds (CPU) | 107224 KB (Memory)
+
+===============================
+Run #7 at: 2025-10-28 19:50:26
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5844 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.05 seconds (CPU) | 107300 KB (Memory)
+
+===============================
+Run #8 at: 2025-10-28 19:50:26
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5508 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107156 KB (Memory)
+
+===============================
+Run #9 at: 2025-10-28 19:50:27
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107188 KB (Memory)
+
+===============================
+Run #10 at: 2025-10-28 19:50:28
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5808 KB (Memory)
+GPU_TIME: 0.14 seconds (Wall) | 0.06 seconds (CPU) | 107200 KB (Memory)
+
+===============================
+Run #1 at: 2025-10-28 19:51:27
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5640 KB (Memory)
+GPU_TIME: 1.63 seconds (Wall) | 0.05 seconds (CPU) | 106968 KB (Memory)
+
+===============================
+Run #2 at: 2025-10-28 19:51:32
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5648 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107300 KB (Memory)
+
+===============================
+Run #3 at: 2025-10-28 19:51:37
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5636 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #4 at: 2025-10-28 19:51:42
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107112 KB (Memory)
+
+===============================
+Run #1 at: 2025-10-28 19:52:00
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5800 KB (Memory)
+GPU_TIME: 1.69 seconds (Wall) | 0.06 seconds (CPU) | 107028 KB (Memory)
+
+===============================
+Run #2 at: 2025-10-28 19:52:05
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5744 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107020 KB (Memory)
+
+===============================
+Run #3 at: 2025-10-28 19:52:10
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5824 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107260 KB (Memory)
+
+===============================
+Run #4 at: 2025-10-28 19:52:15
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #5 at: 2025-10-28 19:52:20
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5760 KB (Memory)
+GPU_TIME: 0.19 seconds (Wall) | 0.05 seconds (CPU) | 107060 KB (Memory)
+
+===============================
+Run #6 at: 2025-10-28 19:52:25
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5824 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.06 seconds (CPU) | 107296 KB (Memory)
+
+===============================
+Run #7 at: 2025-10-28 19:52:30
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5780 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107300 KB (Memory)
+
+===============================
+Run #8 at: 2025-10-28 19:52:35
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5536 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.05 seconds (CPU) | 107068 KB (Memory)
+
+===============================
+Run #9 at: 2025-10-28 19:52:40
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5608 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.06 seconds (CPU) | 107112 KB (Memory)
+
+===============================
+Run #10 at: 2025-10-28 19:52:45
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5720 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 107168 KB (Memory)
+
+===============================
+Run #11 at: 2025-10-28 19:52:50
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5708 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #12 at: 2025-10-28 19:52:55
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 106980 KB (Memory)
+
+===============================
+Run #13 at: 2025-10-28 19:53:00
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5636 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.06 seconds (CPU) | 107232 KB (Memory)
+
+===============================
+Run #14 at: 2025-10-28 19:53:05
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5764 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107036 KB (Memory)
+
+===============================
+Run #15 at: 2025-10-28 19:53:10
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5620 KB (Memory)
+GPU_TIME: 0.19 seconds (Wall) | 0.06 seconds (CPU) | 107080 KB (Memory)
+
+===============================
+Run #16 at: 2025-10-28 19:53:15
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5736 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #17 at: 2025-10-28 19:53:20
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5760 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107156 KB (Memory)
+
+===============================
+Run #18 at: 2025-10-28 19:53:25
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5764 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107060 KB (Memory)
+
+===============================
+Run #19 at: 2025-10-28 19:53:30
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107048 KB (Memory)
+
+===============================
+Run #20 at: 2025-10-28 19:53:35
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5848 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107300 KB (Memory)
+
+===============================
+Run #21 at: 2025-10-28 19:53:40
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5780 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107296 KB (Memory)
+
+===============================
+Run #22 at: 2025-10-28 19:53:45
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5752 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107268 KB (Memory)
+
+===============================
+Run #23 at: 2025-10-28 19:53:51
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5708 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107132 KB (Memory)
+
+===============================
+Run #24 at: 2025-10-28 19:53:56
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5712 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 107300 KB (Memory)
+
+===============================
+Run #25 at: 2025-10-28 19:54:01
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.09 seconds (Wall) | 0.08 seconds (CPU) | 5684 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107184 KB (Memory)
+
+===============================
+Run #26 at: 2025-10-28 19:54:06
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5740 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 106920 KB (Memory)
+
+===============================
+Run #27 at: 2025-10-28 19:54:11
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5844 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #28 at: 2025-10-28 19:54:16
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5824 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107048 KB (Memory)
+
+===============================
+Run #29 at: 2025-10-28 19:54:21
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5836 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107284 KB (Memory)
+
+===============================
+Run #30 at: 2025-10-28 19:54:26
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5704 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107284 KB (Memory)
+
+===============================
+Run #1 at: 2025-10-28 20:02:50
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 1.63 seconds (Wall) | 0.06 seconds (CPU) | 107060 KB (Memory)
+
+===============================
+Run #2 at: 2025-10-28 20:02:55
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5692 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107024 KB (Memory)
+
+===============================
+Run #3 at: 2025-10-28 20:03:00
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.06 seconds (CPU) | 107216 KB (Memory)
+
+===============================
+Run #4 at: 2025-10-28 20:03:05
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5708 KB (Memory)
+GPU_TIME: 0.20 seconds (Wall) | 0.05 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #5 at: 2025-10-28 20:03:10
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5756 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107192 KB (Memory)
+
+===============================
+Run #6 at: 2025-10-28 20:03:15
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107176 KB (Memory)
+
+===============================
+Run #7 at: 2025-10-28 20:03:20
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5816 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107088 KB (Memory)
+
+===============================
+Run #8 at: 2025-10-28 20:03:25
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5708 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.05 seconds (CPU) | 107052 KB (Memory)
+
+===============================
+Run #9 at: 2025-10-28 20:03:30
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.14 seconds (Wall) | 0.05 seconds (CPU) | 106996 KB (Memory)
+
+===============================
+Run #10 at: 2025-10-28 20:03:35
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5692 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107228 KB (Memory)
+
+===============================
+Run #11 at: 2025-10-28 20:03:40
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5776 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.05 seconds (CPU) | 107036 KB (Memory)
+
+===============================
+Run #12 at: 2025-10-28 20:03:45
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5664 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107176 KB (Memory)
+
+===============================
+Run #13 at: 2025-10-28 20:03:50
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.19 seconds (Wall) | 0.06 seconds (CPU) | 107088 KB (Memory)
+
+===============================
+Run #14 at: 2025-10-28 20:03:55
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5552 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107296 KB (Memory)
+
+===============================
+Run #15 at: 2025-10-28 20:04:00
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5828 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107004 KB (Memory)
+
+===============================
+Run #16 at: 2025-10-28 20:04:05
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5668 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107156 KB (Memory)
+
+===============================
+Run #17 at: 2025-10-28 20:04:10
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5820 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 106852 KB (Memory)
+
+===============================
+Run #18 at: 2025-10-28 20:04:15
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5656 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107068 KB (Memory)
+
+===============================
+Run #19 at: 2025-10-28 20:04:20
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5820 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 107072 KB (Memory)
+
+===============================
+Run #20 at: 2025-10-28 20:04:25
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5728 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 107032 KB (Memory)
+
+===============================
+Run #21 at: 2025-10-28 20:04:30
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5792 KB (Memory)
+GPU_TIME: 0.19 seconds (Wall) | 0.06 seconds (CPU) | 106940 KB (Memory)
+
+===============================
+Run #22 at: 2025-10-28 20:04:35
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5716 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.06 seconds (CPU) | 107184 KB (Memory)
+
+===============================
+Run #23 at: 2025-10-28 20:04:40
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5748 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107048 KB (Memory)
+
+===============================
+Run #24 at: 2025-10-28 20:04:45
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5764 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.05 seconds (CPU) | 107060 KB (Memory)
+
+===============================
+Run #25 at: 2025-10-28 20:04:50
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5732 KB (Memory)
+GPU_TIME: 0.17 seconds (Wall) | 0.06 seconds (CPU) | 107268 KB (Memory)
+
+===============================
+Run #26 at: 2025-10-28 20:04:55
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5752 KB (Memory)
+GPU_TIME: 0.18 seconds (Wall) | 0.05 seconds (CPU) | 107100 KB (Memory)
+
+===============================
+Run #27 at: 2025-10-28 20:05:00
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.08 seconds (CPU) | 5676 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 107200 KB (Memory)
+
+===============================
+Run #28 at: 2025-10-28 20:05:05
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.15 seconds (Wall) | 0.06 seconds (CPU) | 107048 KB (Memory)
+
+===============================
+Run #29 at: 2025-10-28 20:05:10
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5784 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.06 seconds (CPU) | 107096 KB (Memory)
+
+===============================
+Run #30 at: 2025-10-28 20:05:15
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.08 seconds (Wall) | 0.07 seconds (CPU) | 5832 KB (Memory)
+GPU_TIME: 0.16 seconds (Wall) | 0.05 seconds (CPU) | 106912 KB (Memory)
+
+===============================
+Run #1 at: 2025-10-31 05:33:34
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 1.37 seconds (Wall) | 1.32 seconds (CPU) | 57468 KB (Memory)
+GPU_TIME: 2.88 seconds (Wall) | 0.68 seconds (CPU) | 145088 KB (Memory)
+
+===============================
+Run #2 at: 2025-10-31 05:33:43
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 1.40 seconds (Wall) | 1.35 seconds (CPU) | 57448 KB (Memory)
+GPU_TIME: 0.97 seconds (Wall) | 0.69 seconds (CPU) | 144888 KB (Memory)
+
+===============================
+Run #3 at: 2025-10-31 05:33:51
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 1.37 seconds (Wall) | 1.33 seconds (CPU) | 57584 KB (Memory)
+GPU_TIME: 1.01 seconds (Wall) | 0.70 seconds (CPU) | 144808 KB (Memory)
+
+===============================
+Run #4 at: 2025-10-31 05:33:59
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 1.34 seconds (Wall) | 1.30 seconds (CPU) | 57768 KB (Memory)
+GPU_TIME: 1.03 seconds (Wall) | 0.68 seconds (CPU) | 145036 KB (Memory)
+
+===============================
+Run #5 at: 2025-10-31 05:34:08
+-------------------------------
+TIMING RESULTS:
+---------------
+CPU_TIME: 1.46 seconds (Wall) | 1.41 seconds (CPU) | 57436 KB (Memory)
+GPU_TIME: 1.01 seconds (Wall) | 0.69 seconds (CPU) | 144820 KB (Memory)
+

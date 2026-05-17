@@ -1,0 +1,7 @@
+===== Building example3 (GPU) =====
+nvcc -O0 -g -DUSE_GPU -o example3_gpu example3.c -L. -lklt_gpu -L/usr/local/lib -L/usr/lib -lm -lcudart
+#nvcc -O0 -g -o example3_gpu example3.c -L. -lklt_gpu -L/usr/local/lib -L/usr/lib -lm -lcudart
+✅ example3_gpu built successfully
+
+===== Running example3 (GPU with Memory Pool) =====
+✅ GPU version completed

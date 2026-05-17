@@ -1,0 +1,16 @@
+*.o
+*.a
+*.so
+klt_cpu
+klt_gpu
+klt_openacc
+out/
+*.pgm
+*.ppm
+*.qdrep
+*.sqlite
+*.nvprof
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

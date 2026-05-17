@@ -1,0 +1,46 @@
+{
+  "timestamp": "2025-10-31T15:17:26.401227",
+  "config": {
+    "image_size": "320x240",
+    "features": 150,
+    "frames": 10,
+    "window_size": "7x7",
+    "pyramid_levels": 2
+  },
+  "runs": 5,
+  "gpu_stats": {
+    "name": "GPU",
+    "mean": 0.15244,
+    "stdev": 0.022015630810858,
+    "min": 0.1319,
+    "max": 0.188,
+    "cv": 14.442161382090005,
+    "data": [
+      0.1439,
+      0.1319,
+      0.1581,
+      0.1403,
+      0.188
+    ]
+  },
+  "cpu_stats": {
+    "name": "CPU",
+    "mean": 0.20806,
+    "stdev": 0.04921268129252864,
+    "min": 0.1817,
+    "max": 0.2956,
+    "cv": 23.653119913740575,
+    "data": [
+      0.2956,
+      0.1946,
+      0.1817,
+      0.1864,
+      0.182
+    ]
+  },
+  "speedup_analysis": {
+    "speedup": 1.364864864864865,
+    "performance_rating": "Good \u2705",
+    "confidence": "Low"
+  }
+}

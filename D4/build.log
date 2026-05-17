@@ -1,0 +1,104 @@
+Compiling error.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   error.c -o error_gpu.o
+Compiling pnmio.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   pnmio.c -o pnmio_gpu.o
+Compiling pyramid.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   pyramid.c -o pyramid_gpu.o
+Compiling klt.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   klt.c -o klt_gpu.o
+Compiling klt_util.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   klt_util.c -o klt_util_gpu.o
+Compiling writeFeatures.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   writeFeatures.c -o writeFeatures_gpu.o
+writeFeatures.c: In function ‘_printHeader’:
+writeFeatures.c:232:17: warning: format not a string literal and no format arguments [-Wformat-security]
+  232 |     fprintf(fp, warning_line);
+      |                 ^~~~~~~~~~~~
+Compiling selectGoodFeatures.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   selectGoodFeatures.c -o selectGoodFeatures_gpu.o
+Compiling trackFeatures.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   trackFeatures.c -o trackFeatures_gpu.o
+trackFeatures.c: In function ‘_computeGradientSumLightingInsensitive’:
+trackFeatures.c:198:19: warning: unused variable ‘sum2’ [-Wunused-variable]
+  198 |   float sum1 = 0, sum2 = 0;
+      |                   ^~~~
+trackFeatures.c:198:9: warning: unused variable ‘sum1’ [-Wunused-variable]
+  198 |   float sum1 = 0, sum2 = 0;
+      |         ^~~~
+trackFeatures.c: At top level:
+trackFeatures.c:640:13: warning: ‘_am_computeAffineMappedImage’ defined but not used [-Wunused-function]
+  640 | static void _am_computeAffineMappedImage(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Compiling storeFeatures.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   storeFeatures.c -o storeFeatures_gpu.o
+Compiling convolve.c (GPU mode)
+gcc -c -O0 -Wall -g -DUSE_GPU   convolve.c -o convolve_gpu.o
+convolve.c: In function ‘_convolveSeparate’:
+convolve.c:268:3: warning: implicit declaration of function ‘_convolveImageHoriz’; did you mean ‘convolveImageHoriz’? [-Wimplicit-function-declaration]
+  268 |   _convolveImageHoriz(imgin, horiz_kernel, tmpimg);
+      |   ^~~~~~~~~~~~~~~~~~~
+      |   convolveImageHoriz
+convolve.c:270:3: warning: implicit declaration of function ‘_convolveImageVert’; did you mean ‘convolveImageVert’? [-Wimplicit-function-declaration]
+  270 |   _convolveImageVert(tmpimg, vert_kernel, imgout);
+      |   ^~~~~~~~~~~~~~~~~~
+      |   convolveImageVert
+convolve.c: At top level:
+convolve.c:324:6: warning: conflicting types for ‘_convolveImageVert’; have ‘void(struct <anonymous> *, ConvolutionKernel,  struct <anonymous> *)’
+  324 | void _convolveImageVert(
+      |      ^~~~~~~~~~~~~~~~~~
+convolve.c:270:3: note: previous implicit declaration of ‘_convolveImageVert’ with type ‘void(struct <anonymous> *, ConvolutionKernel,  struct <anonymous> *)’
+  270 |   _convolveImageVert(tmpimg, vert_kernel, imgout);
+      |   ^~~~~~~~~~~~~~~~~~
+convolve.c:336:6: warning: conflicting types for ‘_convolveImageHoriz’; have ‘void(struct <anonymous> *, ConvolutionKernel,  struct <anonymous> *)’
+  336 | void _convolveImageHoriz(
+      |      ^~~~~~~~~~~~~~~~~~~
+convolve.c:268:3: note: previous implicit declaration of ‘_convolveImageHoriz’ with type ‘void(struct <anonymous> *, ConvolutionKernel,  struct <anonymous> *)’
+  268 |   _convolveImageHoriz(imgin, horiz_kernel, tmpimg);
+      |   ^~~~~~~~~~~~~~~~~~~
+convolve.c:196:13: warning: ‘_convolveImageVert_CPU’ defined but not used [-Wunused-function]
+  196 | static void _convolveImageVert_CPU(
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+convolve.c:144:13: warning: ‘_convolveImageHoriz_CPU’ defined but not used [-Wunused-function]
+  144 | static void _convolveImageHoriz_CPU(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+Compiling CUDA kernel convolve_gpu.cu
+nvcc -c -O0 -g -G --compiler-options -Wall -arch=sm_75 convolve_gpu.cu -o convolve_gpu_kernel.o
+===== Building GPU library =====
+ar rcs libklt_gpu.a error_gpu.o pnmio_gpu.o pyramid_gpu.o klt_gpu.o klt_util_gpu.o writeFeatures_gpu.o selectGoodFeatures_gpu.o trackFeatures_gpu.o storeFeatures_gpu.o convolve_gpu.o    convolve_gpu_kernel.o      
+✅ libklt_gpu.a created
+===== Building example1 (GPU) =====
+nvcc -O0 -g -G --compiler-options -Wall -arch=sm_75 -o example1_gpu example1.c -L. -lklt_gpu -L/usr/local/lib -L/usr/lib -lm -lcudart
+✅ example1_gpu built successfully
+\n===== Running example1 (GPU) =====
+✅ GPU version completed
+\n📄 GPU Output:
+Feature #72:  (254.826309,86.972572) with value of 0
+Feature #73:  (251.700668,165.345245) with value of 0
+Feature #74:  (219.322723,212.319382) with value of 0
+Feature #75:  (27.369162,70.938232) with value of 0
+Feature #76:  (101.051392,150.902924) with value of 0
+Feature #77:  (157.797058,117.902252) with value of 0
+Feature #78:  (67.165718,187.783829) with value of 0
+Feature #79:  (118.093239,114.976646) with value of 0
+Feature #80:  (117.333138,202.915024) with value of 0
+Feature #81:  (220.160950,69.993088) with value of 0
+Feature #82:  (231.863235,212.076080) with value of 0
+Feature #83:  (92.226120,41.897926) with value of 0
+Feature #84:  (277.030090,115.755394) with value of 0
+Feature #85:  (26.324064,104.816154) with value of 0
+Feature #86:  (197.876221,186.971313) with value of 0
+Feature #87:  (149.866440,89.982376) with value of 0
+Feature #88:  (165.780548,69.987434) with value of 0
+Feature #89:  (71.168991,172.850998) with value of 0
+Feature #90:  (135.796555,87.768066) with value of 0
+Feature #91:  (83.384995,212.809555) with value of 0
+Feature #92:  (181.718719,86.954895) with value of 0
+Feature #93:  (47.215267,139.760010) with value of 0
+Feature #94:  (241.389175,100.243759) with value of 0
+Feature #95:  (223.954041,40.009640) with value of 0
+Feature #96:  (77.201675,197.688293) with value of 0
+Feature #97:  (209.735764,190.137390) with value of 0
+Feature #98:  (164.943893,129.196304) with value of 0
+Feature #99:  (-1.000000,-1.000000) with value of -5
+
+⏱️  GPU Time - CPU: 0.05s | Wall: 2.26s | Memory: 97464 KB

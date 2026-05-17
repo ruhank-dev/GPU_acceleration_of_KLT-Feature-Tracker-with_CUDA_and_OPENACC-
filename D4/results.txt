@@ -1,0 +1,1000 @@
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.16 seconds (CPU) | 6384 KB (Memory)
+GPU_TIME: 2.36 seconds (Wall) | 0.13 seconds (CPU) | 101392 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         2.3600 seconds                           │
+│     ├─ Kernel Execution:         0.0580 seconds                           │
+│     └─ Data Transfers:           2.3020 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0580 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.93x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                2.3600 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.07x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0580s (  2.5% of GPU time)                    │
+│   Transfer Overhead:             2.3020s ( 97.5% of GPU time)                    │
+│   Overhead Ratio:                 39.69x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:                2.5% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.93x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.07x (including all overhead)                   │
+│   Speedup Lost to Overhead:     97.5%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.22 seconds (Wall) | 0.20 seconds (CPU) | 6376 KB (Memory)
+GPU_TIME: 0.40 seconds (Wall) | 0.13 seconds (CPU) | 101176 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.2200 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.4000 seconds                           │
+│     ├─ Kernel Execution:         0.0575 seconds                           │
+│     └─ Data Transfers:           0.3425 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.2200 seconds                           │
+│   GPU Kernel Execution:          0.0575 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         3.83x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.2200 seconds                           │
+│   GPU Total Time:                0.4000 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.55x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0575s ( 14.4% of GPU time)                    │
+│   Transfer Overhead:             0.3425s ( 85.6% of GPU time)                    │
+│   Overhead Ratio:                  5.96x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:               14.4% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           3.83x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.55x (including all overhead)                   │
+│   Speedup Lost to Overhead:     85.6%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.19 seconds (Wall) | 0.17 seconds (CPU) | 6388 KB (Memory)
+GPU_TIME: 0.35 seconds (Wall) | 0.13 seconds (CPU) | 101412 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1900 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.3500 seconds                           │
+│     ├─ Kernel Execution:         0.0570 seconds                           │
+│     └─ Data Transfers:           0.2930 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1900 seconds                           │
+│   GPU Kernel Execution:          0.0570 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         3.33x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1900 seconds                           │
+│   GPU Total Time:                0.3500 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.54x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0570s ( 16.3% of GPU time)                    │
+│   Transfer Overhead:             0.2930s ( 83.7% of GPU time)                    │
+│   Overhead Ratio:                  5.14x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:               16.3% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           3.33x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.54x (including all overhead)                   │
+│   Speedup Lost to Overhead:     83.7%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.18 seconds (Wall) | 0.17 seconds (CPU) | 6328 KB (Memory)
+GPU_TIME: 0.38 seconds (Wall) | 0.14 seconds (CPU) | 101468 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1800 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.3800 seconds                           │
+│     ├─ Kernel Execution:         0.0628 seconds                           │
+│     └─ Data Transfers:           0.3172 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1800 seconds                           │
+│   GPU Kernel Execution:          0.0628 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.87x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1800 seconds                           │
+│   GPU Total Time:                0.3800 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.47x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0628s ( 16.5% of GPU time)                    │
+│   Transfer Overhead:             0.3172s ( 83.5% of GPU time)                    │
+│   Overhead Ratio:                  5.05x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:               16.5% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.87x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.47x (including all overhead)                   │
+│   Speedup Lost to Overhead:     83.5%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.18 seconds (Wall) | 0.17 seconds (CPU) | 6324 KB (Memory)
+GPU_TIME: 0.43 seconds (Wall) | 0.15 seconds (CPU) | 101240 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1800 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.4300 seconds                           │
+│     ├─ Kernel Execution:         0.0695 seconds                           │
+│     └─ Data Transfers:           0.3605 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1800 seconds                           │
+│   GPU Kernel Execution:          0.0695 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.59x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1800 seconds                           │
+│   GPU Total Time:                0.4300 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.42x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0695s ( 16.2% of GPU time)                    │
+│   Transfer Overhead:             0.3605s ( 83.8% of GPU time)                    │
+│   Overhead Ratio:                  5.19x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:               16.2% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.59x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.42x (including all overhead)                   │
+│   Speedup Lost to Overhead:     83.8%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.17 seconds (CPU) | 6488 KB (Memory)
+GPU_TIME: 0.36 seconds (Wall) | 0.13 seconds (CPU) | 101456 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.3600 seconds                           │
+│     ├─ Kernel Execution:         0.0604 seconds                           │
+│     └─ Data Transfers:           0.2996 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0604 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.81x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                0.3600 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.47x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0604s ( 16.8% of GPU time)                    │
+│   Transfer Overhead:             0.2996s ( 83.2% of GPU time)                    │
+│   Overhead Ratio:                  4.96x (transfer/compute)                    │
+│                                                                              │
+│   ⚠️  HIGH: Transfers cost more than computation!                           │
+│   💡 Consider: Using CUDA streams, reducing transfer frequency             │
+│                                                                              │
+│   GPU Efficiency:               16.8% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.81x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.47x (including all overhead)                   │
+│   Speedup Lost to Overhead:     83.2%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.16 seconds (CPU) | 6480 KB (Memory)
+GPU_TIME: 0.36 seconds (Wall) | 0.14 seconds (CPU) | 101160 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.3600 seconds                           │
+│     ├─ Kernel Execution:         0.0635 seconds                           │
+│     └─ Data Transfers:           0.2965 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0635 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.68x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                0.3600 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.47x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0635s ( 17.6% of GPU time)                    │
+│   Transfer Overhead:             0.2965s ( 82.4% of GPU time)                    │
+│   Overhead Ratio:                  4.67x (transfer/compute)                    │
+│                                                                              │
+│   ⚠️  HIGH: Transfers cost more than computation!                           │
+│   💡 Consider: Using CUDA streams, reducing transfer frequency             │
+│                                                                              │
+│   GPU Efficiency:               17.6% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.68x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.47x (including all overhead)                   │
+│   Speedup Lost to Overhead:     82.4%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.16 seconds (CPU) | 6392 KB (Memory)
+GPU_TIME: 0.41 seconds (Wall) | 0.13 seconds (CPU) | 101660 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.4100 seconds                           │
+│     ├─ Kernel Execution:         0.0595 seconds                           │
+│     └─ Data Transfers:           0.3505 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0595 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.86x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                0.4100 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.41x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0595s ( 14.5% of GPU time)                    │
+│   Transfer Overhead:             0.3505s ( 85.5% of GPU time)                    │
+│   Overhead Ratio:                  5.89x (transfer/compute)                    │
+│                                                                              │
+│   ❌ CRITICAL: Transfers dominate! Needs optimization                        │
+│   💡 Suggestions: Batch operations, use pinned memory, keep data on GPU   │
+│                                                                              │
+│   GPU Efficiency:               14.5% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.86x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.41x (including all overhead)                   │
+│   Speedup Lost to Overhead:     85.5%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.16 seconds (CPU) | 6492 KB (Memory)
+GPU_TIME: 0.41 seconds (Wall) | 0.15 seconds (CPU) | 101572 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.4100 seconds                           │
+│     ├─ Kernel Execution:         0.0700 seconds                           │
+│     └─ Data Transfers:           0.3400 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0700 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.43x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                0.4100 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.41x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0700s ( 17.1% of GPU time)                    │
+│   Transfer Overhead:             0.3400s ( 82.9% of GPU time)                    │
+│   Overhead Ratio:                  4.86x (transfer/compute)                    │
+│                                                                              │
+│   ⚠️  HIGH: Transfers cost more than computation!                           │
+│   💡 Consider: Using CUDA streams, reducing transfer frequency             │
+│                                                                              │
+│   GPU Efficiency:               17.1% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.43x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.41x (including all overhead)                   │
+│   Speedup Lost to Overhead:     82.9%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+
+===== Running example3 (CPU - NO REBUILD) =====
+✅ CPU version completed
+
+===== Running example3 (GPU - NO REBUILD) =====
+✅ GPU version completed
+
+============================================================
+           CPU vs GPU PERFORMANCE COMPARISON
+           (NO REBUILD - Fast comparison)
+============================================================
+
+TIMING RESULTS:
+---------------
+CPU_TIME: 0.17 seconds (Wall) | 0.16 seconds (CPU) | 6472 KB (Memory)
+GPU_TIME: 0.35 seconds (Wall) | 0.14 seconds (CPU) | 101544 KB (Memory)
+
+DUAL SPEEDUP CALCULATION:
+-------------------------
+
+📊 Analyzing performance data...
+   CPU output: out/example3_cpu/output.txt
+   GPU output: out/example3_gpu/output.txt
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    SPEEDUP ANALYSIS                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIMING SUMMARY                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│                                                                              │
+│   GPU Total Time (Wall):         0.3500 seconds                           │
+│     ├─ Kernel Execution:         0.0659 seconds                           │
+│     └─ Data Transfers:           0.2841 seconds                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 SPEEDUP #1: PURE COMPUTATIONAL (Kernel Time Only)                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Computation:               0.1700 seconds                           │
+│   GPU Kernel Execution:          0.0659 seconds                           │
+│                                                                              │
+│   📊 COMPUTATIONAL SPEEDUP:         2.58x                                     │
+│                                                                              │
+│   ⚠️  MODERATE: Some optimization opportunities remain                      │
+│                                                                              │
+│   This measures: Pure computational speedup (GPU cores vs CPU cores)        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏁 SPEEDUP #2: END-TO-END (Including All Overhead)                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   CPU Total Time:                0.1700 seconds                           │
+│   GPU Total Time:                0.3500 seconds                           │
+│                                                                              │
+│   📊 END-TO-END SPEEDUP:            0.49x                                     │
+│                                                                              │
+│   ❌ SLOWER: GPU is slower than CPU (investigate!)                          │
+│                                                                              │
+│   This measures: Real-world speedup including transfers and overhead        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📈 OVERHEAD ANALYSIS                                                         │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Kernel Time:                   0.0659s ( 18.8% of GPU time)                    │
+│   Transfer Overhead:             0.2841s ( 81.2% of GPU time)                    │
+│   Overhead Ratio:                  4.31x (transfer/compute)                    │
+│                                                                              │
+│   ⚠️  HIGH: Transfers cost more than computation!                           │
+│   💡 Consider: Using CUDA streams, reducing transfer frequency             │
+│                                                                              │
+│   GPU Efficiency:               18.8% (speedup actually realized)                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 FINAL SUMMARY                                                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   Computational Speedup:           2.58x (GPU cores vs CPU cores)                    │
+│   End-to-End Speedup:              0.49x (including all overhead)                   │
+│   Speedup Lost to Overhead:     81.2%                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+
+

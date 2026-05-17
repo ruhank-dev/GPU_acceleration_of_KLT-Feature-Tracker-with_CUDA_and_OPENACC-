@@ -1,0 +1,158 @@
+Makefile:445: warning: overriding recipe for target 'compare'
+Makefile:280: warning: ignoring old recipe for target 'compare'
+Compiling error.c (CPU mode)
+gcc -c -O0 -Wall -g error.c -o error_cpu.o
+Compiling pnmio.c (CPU mode)
+gcc -c -O0 -Wall -g pnmio.c -o pnmio_cpu.o
+Compiling pyramid_wrapper.c (CPU mode)
+gcc -c -O0 -Wall -g pyramid_wrapper.c -o pyramid_wrapper_cpu.o
+Compiling klt.c (CPU mode)
+gcc -c -O0 -Wall -g klt.c -o klt_cpu.o
+Compiling klt_util.c (CPU mode)
+gcc -c -O0 -Wall -g klt_util.c -o klt_util_cpu.o
+Compiling writeFeatures.c (CPU mode)
+gcc -c -O0 -Wall -g writeFeatures.c -o writeFeatures_cpu.o
+writeFeatures.c: In function ‘_printHeader’:
+writeFeatures.c:232:17: warning: format not a string literal and no format arguments [-Wformat-security]
+  232 |     fprintf(fp, warning_line);
+      |                 ^~~~~~~~~~~~
+Compiling selectgoodfeatures_modified.c (CPU mode)
+gcc -c -O0 -Wall -g selectgoodfeatures_modified.c -o selectgoodfeatures_modified_cpu.o
+Compiling trackFeatures.c (CPU mode)
+gcc -c -O0 -Wall -g trackFeatures.c -o trackFeatures_cpu.o
+trackFeatures.c: In function ‘_computeGradientSumLightingInsensitive’:
+trackFeatures.c:210:19: warning: unused variable ‘sum2’ [-Wunused-variable]
+  210 |   float sum1 = 0, sum2 = 0;
+      |                   ^~~~
+trackFeatures.c:210:9: warning: unused variable ‘sum1’ [-Wunused-variable]
+  210 |   float sum1 = 0, sum2 = 0;
+      |         ^~~~
+trackFeatures.c: At top level:
+trackFeatures.c:652:13: warning: ‘_am_computeAffineMappedImage’ defined but not used [-Wunused-function]
+  652 | static void _am_computeAffineMappedImage(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Compiling storeFeatures.c (CPU mode)
+gcc -c -O0 -Wall -g storeFeatures.c -o storeFeatures_cpu.o
+Compiling convolve.c (CPU mode)
+gcc -c -O0 -Wall -g convolve.c -o convolve_cpu.o
+Compiling feature_ops_wrapper.c (CPU mode)
+gcc -c -O0 -Wall -g feature_ops_wrapper.c -o feature_ops_wrapper_cpu.o
+Compiling test_streams.c (CPU mode)
+gcc -c -O0 -Wall -g test_streams.c -o test_streams_cpu.o
+===== Building CPU library =====
+ar rcs libklt_cpu.a error_cpu.o pnmio_cpu.o pyramid_wrapper_cpu.o klt_cpu.o klt_util_cpu.o writeFeatures_cpu.o selectgoodfeatures_modified_cpu.o trackFeatures_cpu.o storeFeatures_cpu.o convolve_cpu.o feature_ops_wrapper_cpu.o test_streams_cpu.o
+✅ libklt_cpu.a created
+===== Building example3 (CPU) =====
+gcc -O0 -Wall -g -o example3_cpu example3.c -L. -lklt_cpu -L/usr/local/lib -L/usr/lib -lm
+example3.c: In function ‘main’:
+example3.c:294:3: warning: implicit declaration of function ‘print_feature_operations_stats’ [-Wimplicit-function-declaration]
+  294 |   print_feature_operations_stats();
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+✅ example3_cpu built successfully
+
+===== Running example3 (CPU) =====
+✅ CPU version completed
+🔧 Compiling error.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU error.c -o error_gpu.o
+🔧 Compiling pnmio.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU pnmio.c -o pnmio_gpu.o
+🔧 Compiling pyramid_wrapper.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU pyramid_wrapper.c -o pyramid_wrapper_gpu.o
+pyramid_wrapper.c:87:13: warning: ‘_KLTComputePyramid_CPU’ defined but not used [-Wunused-function]
+   87 | static void _KLTComputePyramid_CPU(
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+🔧 Compiling klt.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU klt.c -o klt_gpu.o
+🔧 Compiling klt_util.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU klt_util.c -o klt_util_gpu.o
+🔧 Compiling writeFeatures.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU writeFeatures.c -o writeFeatures_gpu.o
+writeFeatures.c: In function ‘_printHeader’:
+writeFeatures.c:232:17: warning: format not a string literal and no format arguments [-Wformat-security]
+  232 |     fprintf(fp, warning_line);
+      |                 ^~~~~~~~~~~~
+🔧 Compiling selectgoodfeatures_modified.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU selectgoodfeatures_modified.c -o selectgoodfeatures_modified_gpu.o
+🔧 Compiling trackFeatures.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU trackFeatures.c -o trackFeatures_gpu.o
+trackFeatures.c: In function ‘_computeGradientSumLightingInsensitive’:
+trackFeatures.c:210:19: warning: unused variable ‘sum2’ [-Wunused-variable]
+  210 |   float sum1 = 0, sum2 = 0;
+      |                   ^~~~
+trackFeatures.c:210:9: warning: unused variable ‘sum1’ [-Wunused-variable]
+  210 |   float sum1 = 0, sum2 = 0;
+      |         ^~~~
+trackFeatures.c: At top level:
+trackFeatures.c:652:13: warning: ‘_am_computeAffineMappedImage’ defined but not used [-Wunused-function]
+  652 | static void _am_computeAffineMappedImage(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+🔧 Compiling storeFeatures.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU storeFeatures.c -o storeFeatures_gpu.o
+🔧 Compiling convolve.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU convolve.c -o convolve_gpu.o
+convolve.c:166:13: warning: ‘_convolveImageVert_CPU’ defined but not used [-Wunused-function]
+  166 | static void _convolveImageVert_CPU(
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+convolve.c:130:13: warning: ‘_convolveImageHoriz_CPU’ defined but not used [-Wunused-function]
+  130 | static void _convolveImageHoriz_CPU(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+🔧 Compiling feature_ops_wrapper.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU feature_ops_wrapper.c -o feature_ops_wrapper_gpu.o
+🔧 Compiling test_streams.c (GPU mode with -DUSE_GPU)
+gcc -c -O0 -Wall -g -DUSE_GPU test_streams.c -o test_streams_gpu.o
+Compiling GPU memory pool (MEMORY ONLY)
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__GPU_MEMORY_POOL_CU__ gpu_memory_pool.cu -o gpu_memory_pool_kernel.o
+gpu_memory_pool.cu: In function ‘void GPU_InitMemoryPool(int, int, int, int)’:
+gpu_memory_pool.cu:90:8: warning: format ‘%zu’ expects argument of type ‘size_t’, but argument 2 has type ‘int’ [-Wformat=]
+   90 |     printf("   Max features: %zu\n", max_n_features);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~
+      |                                  |
+      |                                  int
+gpu_memory_pool.cu:141:8: warning: format ‘%zu’ expects argument of type ‘size_t’, but argument 2 has type ‘int’ [-Wformat=]
+  141 |     printf("   Features: %zu points (%zu KB)\n", max_n_features,
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~
+      |                                              |
+      |                                              int
+Compiling pyramid GPU (PYRAMID COMPUTATION)
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__PYRAMID_GPU_CU__ pyramid_gpu.cu -o pyramid_gpu_kernel.o
+pyramid_gpu.cu(238): warning #177-D: variable "total_h2d" was declared but never referenced
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+pyramid_gpu.cu(238): warning #177-D: variable "total_kernel" was declared but never referenced
+
+pyramid_gpu.cu(238): warning #177-D: variable "total_d2h" was declared but never referenced
+
+Compiling convolution GPU
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__CONVOLVE_GPU_CU__ convolve_gpu.cu -o convolve_gpu_kernel.o
+Compiling separable convolution GPU
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__CONVOLVE_SEP_GPU_CU__ convolve_separable_gpu.cu -o convolve_separable_gpu_kernel.o
+Compiling feature operations GPU
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__FEATURE_OPS_GPU_CU__ feature_ops_gpu.cu -o feature_ops_gpu_kernel.o
+Compiling unified GPU stats
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__GPU_STATS_UNIFIED_CU__ gpu_stats_unified.cu -o gpu_stats_unified_kernel.o	
+🚀 Compiling shared memory convolution GPU
+nvcc -c -O0 --compiler-options -Wall -arch=compute_86 -code=sm_86 -D__CONVOLVE_SHARED_GPU_CU__ convolve_gpu_shared.cu -o convolve_gpu_shared_kernel.o
+convolve_gpu_shared.cu(69): warning #177-D: variable "s_height" was declared but never referenced
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+===== Building GPU library (with shared memory) =====
+ar rcs libklt_gpu.a \
+	error_gpu.o pnmio_gpu.o pyramid_wrapper_gpu.o klt_gpu.o klt_util_gpu.o writeFeatures_gpu.o selectgoodfeatures_modified_gpu.o trackFeatures_gpu.o storeFeatures_gpu.o convolve_gpu.o feature_ops_wrapper_gpu.o test_streams_gpu.o \
+	gpu_memory_pool_kernel.o \
+	pyramid_gpu_kernel.o \
+	convolve_gpu_kernel.o \
+	convolve_separable_gpu_kernel.o \
+	feature_ops_gpu_kernel.o \
+	gpu_stats_unified_kernel.o \
+	convolve_gpu_shared_kernel.o
+✅ libklt_gpu.a created with shared memory
+===== Building example3 (GPU) =====
+nvcc -O0 -g -DUSE_GPU -rdc=true -o example3_gpu example3.c \
+	-L. -lklt_gpu \
+	-lcudadevrt -L/usr/local/lib -L/usr/lib -lm -lcudart -lnvToolsExt
+✅ example3_gpu built successfully
+
+===== Running example3 (GPU with Memory Pool) =====
+make: *** [Makefile:329: run_gpu] Terminated
